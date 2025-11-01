@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deluxe Holidays</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">🌴 Deluxe Holidays</div>
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+          <div class="cart-icon-container">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-badge">0</span>
+          </div>
+          <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <h1>Explore the World with Deluxe Holidays</h1>
+      <p>Your journey begins here — discover breathtaking destinations and unforgettable adventures.</p>
+      <a href="#packages" class="btn">Book Now</a>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section id="destinations">
+    <div class="section-container">
+      <h2 class="section-title">Popular Destinations</h2>
+      <div class="destination-container">
+        <div class="destination-card"><img src="./images/PD paris france.webp"><h3>Paris, France</h3></div>
+        <div class="destination-card"><img src="./images/PD tokyo japan.webp"><h3>Tokyo, Japan</h3></div>
+        <div class="destination-card"><img src="./images/PD dubai uae.webp"><h3>Dubai, UAE</h3></div>
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section id="packages">
+    <div class="section-container">
+      <h2 class="section-title">Travel Packages</h2>
+      <div class="package-container">
+        <div class="package-card">
+          <img src="./images/pkg beach gateway.webp">
+          <div class="package-info">
+            <h3>Beach Getaway</h3><p>3 Nights | Maldives</p><span class="price">$799</span>
+            <button class="btn book-now-btn" data-package="Beach Getaway" data-price="799">Book Now</button>
+          </div>
+        </div>
+        <div class="package-card">
+          <img src="./images/pkg mountain escape.webp">
+          <div class="package-info">
+            <h3>Mountain Escape</h3><p>5 Nights | Switzerland</p><span class="price">$999</span>
+            <button class="btn book-now-btn" data-package="Mountain Escape" data-price="999">Book Now</button>
+          </div>
+        </div>
+        <div class="package-card">
+          <img src="./images/pkg desert safari.jpg">
+          <div class="package-info">
+            <h3>Desert Safari</h3><p>2 Nights | Dubai</p><span class="price">$499</span>
+            <button class="btn book-now-btn" data-package="Desert Safari" data-price="499">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery">
+    <div class="section-container">
+      <h2 class="section-title">Travel Gallery</h2>
+      <div class="gallery-grid">
+        <img src="./images/gallary1.avif">
+        <img src="./images/gallery2.avif">
+        <img src="./images/gallery3.avif">
+        <img src="./images/gallery4.avif">
+       
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-container">
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <div class="contact-map">
+          <iframe src="https://www.google.com/maps?q=Pakistan&output=embed" allowfullscreen loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Deluxe Holidays Travel Agency | All Rights Reserved</p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/deluxeholidaysofficial?mibextid=ZbWKwL"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/deluxeholidayslahore?igsh=MXhjamQ5bjJneDRydQ=="><i class="fab fa-instagram"></i></a>
+      <a href="https://youtube.com/@deluxeholidayscom?si=nHIxDZvl7sADYerN"><i class="fab fa-youtube"></i></a>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- SCRIPT -->
+  <script src="scripts.js"></script>
+</body>
+</html>
